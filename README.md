@@ -5,4 +5,4 @@ To access the material, either copy the code into a online website that allows y
 
 (updating unit 2 pretty soon to add two column chart proofs)
 
-(revised a few code)
+(revised 
