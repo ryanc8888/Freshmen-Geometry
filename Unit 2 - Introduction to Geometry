@@ -281,6 +281,9 @@ PAIRS = [
     ["Congruent Complements Theorem", "Angles complementary to the same angle are congruent"],
 ]
 
+<!-- This is a single-line comment -->
+<p>This text will show up on the page.</p>
+
 QS = [
     ["Segments", "Q is the midpoint of PR. PQ = 6x − 7 and QR = 5x + 1. What is PR?", ["41", "82", "8", "58"], 1, "6x − 7 = 5x + 1 gives x = 8. PQ = 41, so PR = 82."],
     ["Segments", "EG = 59, EF = 8x − 14, FG = 4x + 1 with F between E and G. What is EF?", ["25", "34", "6", "59"], 1, "12x − 13 = 59 gives x = 6. EF = 8(6) − 14 = 34."],
